@@ -1,91 +1,275 @@
 <!DOCTYPE html>
-<!-- saved from url=(0065)file:index.html#about -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html lang="en">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Le Hoang Uyen Nguyen — Risk Management &amp; Data Analysis Portfolio">
+<meta name="description" content="Le Hoang Uyen Nguyen — Risk Management & Data Analysis Portfolio">
 <title>Le Hoang Uyen Nguyen — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="./index_files/css2" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+  :root {
+    --bg: #0f172a;
+    --bg-soft: #111c34;
+    --panel: #16233f;
+    --panel-hover: #1b2b4d;
+    --border: rgba(148, 163, 184, 0.18);
+    --text: #e5ecf6;
+    --muted: #9fb0ca;
+    --muted-2: #7f91ad;
+    --navy-accent: #8fb3ff;
+    --teal-accent: #73d6d0;
+    --lavender-accent: #b5a6ff;
+    --button: #dbe7ff;
+    --button-text: #0f172a;
+    --shadow: 0 18px 50px rgba(2, 6, 23, 0.28);
+  }
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', system-ui, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.7; font-size: 16px; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+  }
   a { color: inherit; text-decoration: none; }
 
   nav {
-    position: sticky; top: 0;
-    background: rgba(250,250,250,0.92);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border-bottom: 0.5px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
     padding: 0 2rem;
-    display: flex; justify-content: space-between; align-items: center;
-    height: 56px; z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    z-index: 100;
   }
-  nav .logo { font-size: 15px; font-weight: 500; letter-spacing: -0.3px; }
+  nav .logo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    color: #f8fbff;
+  }
   nav ul { list-style: none; display: flex; gap: 2rem; }
-  nav ul a { font-size: 14px; color: #666; transition: color 0.2s; }
-  nav ul a:hover { color: #1a1a1a; }
+  nav ul a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: color 0.2s ease;
+  }
+  nav ul a:hover { color: #ffffff; }
 
-  .container { max-width: 760px; margin: 0 auto; padding: 80px 2rem; }
-  .divider { border: none; border-top: 0.5px solid #e8e8e8; max-width: 760px; margin: 0 auto; }
+  .container { max-width: 760px; margin: 0 auto; padding: 84px 2rem; }
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    max-width: 760px;
+    margin: 0 auto;
+  }
 
-  /* Hero */
-  #hero { padding-top: 100px; padding-bottom: 80px; }
-  .hero-tag { font-size: 13px; color: #888; letter-spacing: 0.5px; margin-bottom: 16px; }
-  #hero h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 500; letter-spacing: -1.5px; line-height: 1.15; margin-bottom: 20px; color: #111; }
-  #hero h1 span { color: #bbb; }
-  #hero p { font-size: 17px; color: #555; max-width: 520px; margin-bottom: 32px; }
+  #hero {
+    padding-top: 110px;
+    padding-bottom: 88px;
+    background:
+      radial-gradient(circle at top right, rgba(115, 214, 208, 0.12), transparent 26%),
+      radial-gradient(circle at top left, rgba(143, 179, 255, 0.16), transparent 32%),
+      var(--bg);
+  }
+  .hero-tag {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--teal-accent);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    padding: 6px 12px;
+    border: 1px solid rgba(115, 214, 208, 0.22);
+    border-radius: 999px;
+    background: rgba(115, 214, 208, 0.08);
+  }
+  #hero h1 {
+    font-size: clamp(34px, 6vw, 54px);
+    font-weight: 600;
+    letter-spacing: -1.8px;
+    line-height: 1.12;
+    margin-bottom: 22px;
+    color: #f8fbff;
+  }
+  #hero h1 span { color: var(--navy-accent); }
+  #hero p {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 560px;
+    margin-bottom: 34px;
+  }
   .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn { display: inline-block; padding: 10px 22px; border-radius: 6px; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .btn-primary { background: #111; color: #fff; border: none; }
-  .btn-primary:hover { background: #333; }
-  .btn-outline { border: 0.5px solid #ccc; color: #333; background: transparent; }
-  .btn-outline:hover { border-color: #999; background: #f5f5f5; }
+  .btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--button);
+    color: var(--button-text);
+    border: 1px solid transparent;
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(219, 231, 255, 0.12);
+  }
+  .btn-outline {
+    border: 1px solid var(--border);
+    color: #eef4ff;
+    background: rgba(255, 255, 255, 0.02);
+  }
+  .btn-outline:hover {
+    border-color: rgba(143, 179, 255, 0.45);
+    background: rgba(143, 179, 255, 0.08);
+  }
 
-  /* About */
-  .section-label { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #aaa; margin-bottom: 24px; }
-  #about p { font-size: 16px; color: #444; margin-bottom: 14px; max-width: 600px; }
-  .skills-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-  .skill-tag { font-size: 12px; padding: 5px 12px; border: 0.5px solid #ddd; border-radius: 20px; color: #555; background: #fff; }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--teal-accent);
+    margin-bottom: 24px;
+  }
+  #about p {
+    font-size: 16px;
+    color: var(--muted);
+    margin-bottom: 14px;
+    max-width: 620px;
+  }
+  .skills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+  }
+  .skill-tag {
+    font-size: 12px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: #d9e4f7;
+    background: rgba(255, 255, 255, 0.04);
+  }
 
-  /* Projects */
   .project-card {
-    border: 0.5px solid #e4e4e4; border-radius: 10px;
-    padding: 24px 28px; background: #fff; margin-bottom: 16px;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 28px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+    margin-bottom: 16px;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
     display: block;
+    box-shadow: var(--shadow);
   }
-  .project-card:hover { border-color: #bbb; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
-  .project-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
-  .project-title { font-size: 16px; font-weight: 500; color: #111; }
-  .project-arrow { font-size: 13px; color: #bbb; transition: color 0.2s; }
-  .project-card:hover .project-arrow { color: #555; }
-  .project-desc { font-size: 14px; color: #666; margin-bottom: 16px; line-height: 1.6; }
-  .project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .ptag { font-size: 11px; padding: 3px 10px; background: #f3f3f3; border-radius: 4px; color: #777; }
+  .project-card:hover {
+    border-color: rgba(143, 179, 255, 0.36);
+    background: linear-gradient(180deg, rgba(143,179,255,0.06), rgba(255,255,255,0.03));
+    transform: translateY(-2px);
+  }
+  .project-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+  .project-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f6f9ff;
+  }
+  .project-arrow {
+    font-size: 14px;
+    color: var(--navy-accent);
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+  .project-card:hover .project-arrow {
+    transform: translate(2px, -2px);
+    color: #ffffff;
+  }
+  .project-desc {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 16px;
+    line-height: 1.65;
+  }
+  .project-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ptag {
+    font-size: 11px;
+    padding: 4px 10px;
+    background: rgba(115, 214, 208, 0.08);
+    border: 1px solid rgba(115, 214, 208, 0.12);
+    border-radius: 999px;
+    color: #caece8;
+  }
 
-  /* Contact */
-  #contact p { font-size: 16px; color: #555; margin-bottom: 28px; max-width: 480px; }
-  .contact-links { display: flex; flex-direction: column; gap: 10px; }
+  #contact p {
+    font-size: 16px;
+    color: var(--muted);
+    margin-bottom: 28px;
+    max-width: 480px;
+  }
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
   .contact-link {
-    display: flex; align-items: center; gap: 10px;
-    font-size: 14px; color: #555; padding: 12px 16px;
-    border: 0.5px solid #e4e4e4; border-radius: 8px;
-    background: #fff; transition: border-color 0.2s;
-    width: fit-content; min-width: 240px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #d7e3f7;
+    padding: 13px 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    width: fit-content;
+    min-width: 240px;
   }
-  .contact-link:hover { border-color: #bbb; color: #111; }
-  .c-icon { width: 16px; height: 16px; opacity: 0.45; flex-shrink: 0; }
+  .contact-link:hover {
+    border-color: rgba(181, 166, 255, 0.38);
+    background: rgba(181, 166, 255, 0.08);
+    transform: translateY(-1px);
+  }
+  .c-icon { width: 16px; height: 16px; opacity: 0.75; flex-shrink: 0; }
 
-  footer { border-top: 0.5px solid #e8e8e8; text-align: center; padding: 32px 2rem; font-size: 13px; color: #bbb; }
+  footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 32px 2rem;
+    font-size: 13px;
+    color: var(--muted-2);
+  }
 
   @media (max-width: 600px) {
-    nav ul { gap: 1.2rem; }
-    .project-card-top { flex-direction: column; gap: 4px; }
+    nav { padding: 0 1rem; }
+    nav ul { gap: 1rem; }
+    .container { padding: 72px 1.25rem; }
+    .project-card-top { flex-direction: column; gap: 6px; }
   }
+
+  /* White body copy; retain the existing accent colors for headings and labels. */
+  #hero p:not(.hero-tag),
+  #about p:not(.section-label),
+  #projects .project-desc,
+  #contact p:not(.section-label) { color: #ffffff; }
+  #hero .hero-tag, #about .section-label, #projects .section-label, #contact .section-label { color: var(--teal-accent); }
 </style>
 </head>
 <body>
@@ -93,13 +277,12 @@
 <nav>
   <span class="logo">Le Hoang Uyen Nguyen</span>
   <ul>
-    <li><a href="index.html#about">About</a></li>
-    <li><a href="index.html#projects">Projects</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="container">
     <p class="hero-tag">Master Student in Econometrics · Business Analytics</p>
@@ -109,15 +292,14 @@
     </h1>
     <p>Young professional with a passion for data analysis, visualization, and making complex problems understandable.</p>
     <div class="hero-btns">
-      <a href="index.html#projects" class="btn btn-primary">View my work</a>
-      <a href="index.html#contact" class="btn btn-outline">Get in touch</a>
+      <a href="#projects" class="btn btn-primary">View my work</a>
+      <a href="#contact" class="btn btn-outline">Get in touch</a>
     </div>
   </div>
 </section>
 
 <hr class="divider">
 
-<!-- ABOUT -->
 <section id="about">
   <div class="container">
     <p class="section-label">About</p>
@@ -138,7 +320,6 @@
 
 <hr class="divider">
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="container">
     <p class="section-label">Projects</p>
@@ -185,13 +366,12 @@
 
 <hr class="divider">
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="container">
     <p class="section-label">Contact</p>
     <p>Interested in working together or just want to say hi? I'd love to hear from you.</p>
     <div class="contact-links">
-      <a href="nguyenlehoanguyen11@gmail.com" class="contact-link">
+      <a href="mailto:nguyenlehoanguyen11@gmail.com" class="contact-link">
         <svg class="c-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
         </svg>
@@ -217,6 +397,5 @@
 
 <footer>© 2026 Le Hoang Uyen Nguyen · uyennguyen.de</footer>
 
-
-
-</body></html>
+</body>
+</html>
